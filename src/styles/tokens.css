@@ -1,0 +1,47 @@
+:root {
+    /* === COULEURS DE FOND === */
+    --bg-page: #F4F7FB;
+    --bg-card: #FFFFFF;
+    --bg-input: #FFFFFF;
+    --bg-info-banner: #EEF2FF;
+    --bg-badge: #F0F9FF;
+    --bg-badge-hover: #E0F2FE;
+    --bg-result-card: #EFF6FF;
+
+    /* === COULEURS PRIMAIRES (Bleu Indigo / Royal Médical) === */
+    --color-primary: #2563EB;
+    --color-primary-hover: #1D4ED8;
+    --color-primary-light: #DBEAFE;
+    --color-primary-dark: #1E3A8A;
+
+    /* === COULEURS ACCENT & ÉTATS === */
+    --color-accent: #0284C7;
+    --color-accent-border: #7DD3FC;
+    --color-success: #059669;
+    --color-warning: #D97706;
+    --color-danger: #DC2626;
+
+    /* === TEXTES (Contraste WCAG AA validé) === */
+    --text-main: #0F172A;
+    --text-secondary: #334155;
+    --text-muted: #475569;
+    --text-inverse: #FFFFFF;
+
+    /* === BORDURES & OMBRES === */
+    --border-subtle: #CBD5E1;
+    --border-focus: #2563EB;
+    --border-info: #C7D2FE;
+    --shadow-card: 0 4px 20px -2px rgba(15, 23, 42, 0.06);
+    --shadow-focus: 0 0 0 3px rgba(37, 99, 235, 0.2);
+
+    /* === RAYONS & ESPACEMENTS === */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    --radius-full: 9999px;
+
+    --space-xs: 6px;
+    --space-sm: 12px;
+    --space-md: 18px;
+    --space-lg: 24px;
+}
